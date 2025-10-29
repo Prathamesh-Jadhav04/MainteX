@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔧 Predictive Maintenance App
 
 A machine learning-powered Streamlit web application to predict failures in industrial machinery and classify the type of failure, enabling proactive maintenance and reducing downtime.
@@ -37,3 +38,6 @@ Prathamesh Jadhav
 🔗 LinkedIn:'https://www.linkedin.com/in/prathamesh-jadhav-33540637b/'
 💻 GitHub:'https://github.com/Prathamesh-Jadhav04'
 
+=======
+# MainteX
+>>>>>>> bff6b0f35bcffd2fb72fb5a75e89f94d7e55d045
