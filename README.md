@@ -6,7 +6,7 @@ A machine learning-powered Streamlit web application to predict failures in indu
 ## 🚀 Live Deployment
 Click below to launch the app in your browser:
 
-👉 
+👉  https://maintex.streamlit.app/
 
 
 ---
